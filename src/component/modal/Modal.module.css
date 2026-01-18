@@ -1,0 +1,45 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: #00000060;
+}
+.main {
+    padding: 20px;
+    background-color: #fff;
+    width: 350px;
+    margin: auto;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.main h2 {
+    text-align: center;
+}
+.main label {
+    margin: 15px 0;
+    display: block;
+}
+.main label span {
+    padding-bottom: 3px;
+    display: block;
+    cursor: pointer;
+}
+.main label input {
+    width: 100%;
+    padding: 8px 4px;
+}
+.main .center {
+    text-align: center;
+}
+.main button {
+    width: fit-content;
+    color: #fff;
+    background: #ff6051;
+    padding: 4px 8px;
+    border-radius: 2px;
+    outline: 0;
+    border: 0;
+    cursor: pointer;
+}
